@@ -1,0 +1,2447 @@
+{
+  "HTML-1": {
+    "type": "HTML",
+    "emails": [
+      {
+        "email": "mason@altitudexarcana.org",
+        "domain": "altitudexarcana.org",
+        "first_name": "mason",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "ryan@astroshape.org",
+        "domain": "astroshape.org",
+        "first_name": "ryan",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "walter@chromosynergyhalcyon.org",
+        "domain": "chromosynergyhalcyon.org",
+        "first_name": "walter",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "nathan@elicemergechannel.com",
+        "domain": "elicemergechannel.com",
+        "first_name": "nathan",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "rose@emberapathgist.org",
+        "domain": "emberapathgist.org",
+        "first_name": "rose",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "martin@eminenmarketcharge.com",
+        "domain": "eminenmarketcharge.com",
+        "first_name": "martin",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "thomas@expervaulttrix.org",
+        "domain": "expervaulttrix.org",
+        "first_name": "thomas",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "ralph@forsaocity.org",
+        "domain": "forsaocity.org",
+        "first_name": "ralph",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "ryan@gigasteer.org",
+        "domain": "gigasteer.org",
+        "first_name": "ryan",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "timothy@imagiaxiomaticmomentumx.org",
+        "domain": "imagiaxiomaticmomentumx.org",
+        "first_name": "timothy",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "louis@intretruealignamplifier.com",
+        "domain": "intretruealignamplifier.com",
+        "first_name": "louis",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "ronald@intretruealignlife.org",
+        "domain": "intretruealignlife.org",
+        "first_name": "ronald",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "hannah@launchzephyr.org",
+        "domain": "launchzephyr.org",
+        "first_name": "hannah",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "walter@marvelalchem.com",
+        "domain": "marvelalchem.com",
+        "first_name": "walter",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "lawrence@nexsysthrive.com",
+        "domain": "nexsysthrive.com",
+        "first_name": "lawrence",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "paige@pleniluminousfreeflow.org",
+        "domain": "pleniluminousfreeflow.org",
+        "first_name": "paige",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "george@pulsecoremax.com",
+        "domain": "pulsecoremax.com",
+        "first_name": "george",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "kelsey@radiusxchroma.com",
+        "domain": "radiusxchroma.com",
+        "first_name": "kelsey",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "skylar@replyscalar.com",
+        "domain": "replyscalar.com",
+        "first_name": "skylar",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "randy@skylimeridian.org",
+        "domain": "skylimeridian.org",
+        "first_name": "randy",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "landon@tryactkit.com",
+        "domain": "tryactkit.com",
+        "first_name": "landon",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "freya@trybaseops.com",
+        "domain": "trybaseops.com",
+        "first_name": "freya",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "lola@trybeampro.com",
+        "domain": "trybeampro.com",
+        "first_name": "lola",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "max@trybeamtech.com",
+        "domain": "trybeamtech.com",
+        "first_name": "max",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "tess@tryforgeops.com",
+        "domain": "tryforgeops.com",
+        "first_name": "tess",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "zara@useatlasstack.com",
+        "domain": "useatlasstack.com",
+        "first_name": "zara",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "casey@useauratech.com",
+        "domain": "useauratech.com",
+        "first_name": "casey",
+        "batch": "Batch 1"
+      }
+    ]
+  },
+  "HTML-2": {
+    "type": "HTML",
+    "emails": [
+      {
+        "email": "carl@altitudexarcana.org",
+        "domain": "altitudexarcana.org",
+        "first_name": "carl",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "louis@argentinnovationconfluence.com",
+        "domain": "argentinnovationconfluence.com",
+        "first_name": "louis",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "penelope@chromosynergyhalcyon.org",
+        "domain": "chromosynergyhalcyon.org",
+        "first_name": "penelope",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "keith@crispoutreachess.org",
+        "domain": "crispoutreachess.org",
+        "first_name": "keith",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "scott@decaallies.org",
+        "domain": "decaallies.org",
+        "first_name": "scott",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "emily@eclipseintrinsicmoto.com",
+        "domain": "eclipseintrinsicmoto.com",
+        "first_name": "emily",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "luna@ecliradiantxradiance.com",
+        "domain": "ecliradiantxradiance.com",
+        "first_name": "luna",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "henry@elicemergechannel.com",
+        "domain": "elicemergechannel.com",
+        "first_name": "henry",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "wayne@expaflowmaticnet.com",
+        "domain": "expaflowmaticnet.com",
+        "first_name": "wayne",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "gregory@expervaulttrix.org",
+        "domain": "expervaulttrix.org",
+        "first_name": "gregory",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "sarah@fulcrumbeacon.com",
+        "domain": "fulcrumbeacon.com",
+        "first_name": "sarah",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "vincent@halonectra.org",
+        "domain": "halonectra.org",
+        "first_name": "vincent",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "ronald@inspirexmastery.com",
+        "domain": "inspirexmastery.com",
+        "first_name": "ronald",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "jonathan@intretruealignlife.org",
+        "domain": "intretruealignlife.org",
+        "first_name": "jonathan",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "juliana@launchzephyr.org",
+        "domain": "launchzephyr.org",
+        "first_name": "juliana",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "thomas@marvelalchem.com",
+        "domain": "marvelalchem.com",
+        "first_name": "thomas",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "james@mondovalenceact.org",
+        "domain": "mondovalenceact.org",
+        "first_name": "james",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "grace@mystistreamtag.com",
+        "domain": "mystistreamtag.com",
+        "first_name": "grace",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "grace@ourwisestack.com",
+        "domain": "ourwisestack.com",
+        "first_name": "grace",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "natalia@pleniluminousfreeflow.org",
+        "domain": "pleniluminousfreeflow.org",
+        "first_name": "natalia",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "madeline@pulsecoremax.com",
+        "domain": "pulsecoremax.com",
+        "first_name": "madeline",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "violet@radiusxchroma.com",
+        "domain": "radiusxchroma.com",
+        "first_name": "violet",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "zachary@replyscalar.com",
+        "domain": "replyscalar.com",
+        "first_name": "zachary",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "scott@tryarctools.com",
+        "domain": "tryarctools.com",
+        "first_name": "scott",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "june@tryaxistools.com",
+        "domain": "tryaxistools.com",
+        "first_name": "june",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "tori@trybolttools.com",
+        "domain": "trybolttools.com",
+        "first_name": "tori",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "olive@usebeamops.com",
+        "domain": "usebeamops.com",
+        "first_name": "olive",
+        "batch": "Batch 1"
+      }
+    ]
+  },
+  "HTML-3": {
+    "type": "HTML",
+    "emails": [
+      {
+        "email": "brittany@altitudexarcana.org",
+        "domain": "altitudexarcana.org",
+        "first_name": "brittany",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "jacob@amplifyarcadiatele.org",
+        "domain": "amplifyarcadiatele.org",
+        "first_name": "jacob",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "lucy@astroshape.org",
+        "domain": "astroshape.org",
+        "first_name": "lucy",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "jacob@beamoadaptiveroad.org",
+        "domain": "beamoadaptiveroad.org",
+        "first_name": "jacob",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "gregory@crispoutreachess.org",
+        "domain": "crispoutreachess.org",
+        "first_name": "gregory",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "mason@decaallies.org",
+        "domain": "decaallies.org",
+        "first_name": "mason",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "sarah@eliteillumineastra.com",
+        "domain": "eliteillumineastra.com",
+        "first_name": "sarah",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "scott@eminenmarketcharge.com",
+        "domain": "eminenmarketcharge.com",
+        "first_name": "scott",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "sarah@expaflowmaticnet.com",
+        "domain": "expaflowmaticnet.com",
+        "first_name": "sarah",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "david@freedomquantify.org",
+        "domain": "freedomquantify.org",
+        "first_name": "david",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "carly@inspirexmastery.com",
+        "domain": "inspirexmastery.com",
+        "first_name": "carly",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "stephanie@lidocrestviewmira.org",
+        "domain": "lidocrestviewmira.org",
+        "first_name": "stephanie",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "russell@marvelalchem.com",
+        "domain": "marvelalchem.com",
+        "first_name": "russell",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "chloe@mistsolidcore.org",
+        "domain": "mistsolidcore.org",
+        "first_name": "chloe",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "lawrence@mondovalenceact.org",
+        "domain": "mondovalenceact.org",
+        "first_name": "lawrence",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "michelle@mystistreamtag.com",
+        "domain": "mystistreamtag.com",
+        "first_name": "michelle",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "scott@reimaginefuso.com",
+        "domain": "reimaginefuso.com",
+        "first_name": "scott",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "philip@sensaluminatetint.com",
+        "domain": "sensaluminatetint.com",
+        "first_name": "philip",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "lawrence@symcultivator.org",
+        "domain": "symcultivator.org",
+        "first_name": "lawrence",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "ora@tryarctools.com",
+        "domain": "tryarctools.com",
+        "first_name": "ora",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "hadley@tryatlaskit.com",
+        "domain": "tryatlaskit.com",
+        "first_name": "hadley",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "zelda@tryaxiskit.com",
+        "domain": "tryaxiskit.com",
+        "first_name": "zelda",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "fiona@tryaxisstack.com",
+        "domain": "tryaxisstack.com",
+        "first_name": "fiona",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "sadie@useatlasstack.com",
+        "domain": "useatlasstack.com",
+        "first_name": "sadie",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "lucas@useauratools.com",
+        "domain": "useauratools.com",
+        "first_name": "lucas",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "lucas@usebeamops.com",
+        "domain": "usebeamops.com",
+        "first_name": "lucas",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "timothy@vectraempyrean.org",
+        "domain": "vectraempyrean.org",
+        "first_name": "timothy",
+        "batch": "Batch 2"
+      }
+    ]
+  },
+  "HTML-4": {
+    "type": "HTML",
+    "emails": [
+      {
+        "email": "patrick@argentinnovationconfluence.com",
+        "domain": "argentinnovationconfluence.com",
+        "first_name": "patrick",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "patrick@bestcrown.org",
+        "domain": "bestcrown.org",
+        "first_name": "patrick",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "jose@curvetriumph.com",
+        "domain": "curvetriumph.com",
+        "first_name": "jose",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "olivia@eliteillumineastra.com",
+        "domain": "eliteillumineastra.com",
+        "first_name": "olivia",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "samuel@eminenmarketcharge.com",
+        "domain": "eminenmarketcharge.com",
+        "first_name": "samuel",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "jesse@forsaocity.org",
+        "domain": "forsaocity.org",
+        "first_name": "jesse",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "philip@frontresonatenovelty.com",
+        "domain": "frontresonatenovelty.com",
+        "first_name": "philip",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "mason@fulcrumbeacon.com",
+        "domain": "fulcrumbeacon.com",
+        "first_name": "mason",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "lauren@gigasteer.org",
+        "domain": "gigasteer.org",
+        "first_name": "lauren",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "james@gradiessentialwire.com",
+        "domain": "gradiessentialwire.com",
+        "first_name": "james",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "larry@gyrohalcyoncanvas.org",
+        "domain": "gyrohalcyoncanvas.org",
+        "first_name": "larry",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "thomas@halonectra.org",
+        "domain": "halonectra.org",
+        "first_name": "thomas",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "richard@imagiaxiomaticmomentumx.org",
+        "domain": "imagiaxiomaticmomentumx.org",
+        "first_name": "richard",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "james@lidocrestviewmira.org",
+        "domain": "lidocrestviewmira.org",
+        "first_name": "james",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "henry@mistsolidcore.org",
+        "domain": "mistsolidcore.org",
+        "first_name": "henry",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "george@mystistreamtag.com",
+        "domain": "mystistreamtag.com",
+        "first_name": "george",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "octavia@ourvaultstack.com",
+        "domain": "ourvaultstack.com",
+        "first_name": "octavia",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "robert@pleniluminousfreeflow.org",
+        "domain": "pleniluminousfreeflow.org",
+        "first_name": "robert",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "wayne@powetask.org",
+        "domain": "powetask.org",
+        "first_name": "wayne",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "carl@provocrestlineome.com",
+        "domain": "provocrestlineome.com",
+        "first_name": "carl",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "nora@pulsecoremax.com",
+        "domain": "pulsecoremax.com",
+        "first_name": "nora",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "lisa@resonateunlimited.org",
+        "domain": "resonateunlimited.org",
+        "first_name": "lisa",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "nicholas@traceelev.com",
+        "domain": "traceelev.com",
+        "first_name": "nicholas",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "isla@tryauragen.com",
+        "domain": "tryauragen.com",
+        "first_name": "isla",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "kyra@tryforgeops.com",
+        "domain": "tryforgeops.com",
+        "first_name": "kyra",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "vida@tryfuturepro.com",
+        "domain": "tryfuturepro.com",
+        "first_name": "vida",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "hank@useauratech.com",
+        "domain": "useauratech.com",
+        "first_name": "hank",
+        "batch": "Batch 1"
+      }
+    ]
+  },
+  "HTML-5": {
+    "type": "HTML",
+    "emails": [
+      {
+        "email": "jonathan@ascendozenflowmeter.org",
+        "domain": "ascendozenflowmeter.org",
+        "first_name": "jonathan",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "jeremy@bizrefinevalor.org",
+        "domain": "bizrefinevalor.org",
+        "first_name": "jeremy",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "william@decagammadesk.org",
+        "domain": "decagammadesk.org",
+        "first_name": "william",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "mason@eclipseintrinsicmoto.com",
+        "domain": "eclipseintrinsicmoto.com",
+        "first_name": "mason",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "jasmine@eliteillumineastra.com",
+        "domain": "eliteillumineastra.com",
+        "first_name": "jasmine",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "eric@freedomquantify.org",
+        "domain": "freedomquantify.org",
+        "first_name": "eric",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "howard@gradiessentialwire.com",
+        "domain": "gradiessentialwire.com",
+        "first_name": "howard",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "sean@gyrohalcyoncanvas.org",
+        "domain": "gyrohalcyoncanvas.org",
+        "first_name": "sean",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "jonathan@inspirexmastery.com",
+        "domain": "inspirexmastery.com",
+        "first_name": "jonathan",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "ruby@juxtaprimacyenrich.com",
+        "domain": "juxtaprimacyenrich.com",
+        "first_name": "ruby",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "michael@mindfocuscanvas.org",
+        "domain": "mindfocuscanvas.org",
+        "first_name": "michael",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "scott@mondovalenceact.org",
+        "domain": "mondovalenceact.org",
+        "first_name": "scott",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "ellie@nexsysthrive.com",
+        "domain": "nexsysthrive.com",
+        "first_name": "ellie",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "eva@ourwisestack.com",
+        "domain": "ourwisestack.com",
+        "first_name": "eva",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "demi@ourzentools.com",
+        "domain": "ourzentools.com",
+        "first_name": "demi",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "jesse@powetask.org",
+        "domain": "powetask.org",
+        "first_name": "jesse",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "madeline@protocrew.co",
+        "domain": "protocrew.co",
+        "first_name": "madeline",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "patrick@provocrestlineome.com",
+        "domain": "provocrestlineome.com",
+        "first_name": "patrick",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "naomi@radarwiki.org",
+        "domain": "radarwiki.org",
+        "first_name": "naomi",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "william@resonateunlimited.org",
+        "domain": "resonateunlimited.org",
+        "first_name": "william",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "peter@skylimeridian.org",
+        "domain": "skylimeridian.org",
+        "first_name": "peter",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "nathan@symcultivator.org",
+        "domain": "symcultivator.org",
+        "first_name": "nathan",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "lori@tryaxistools.com",
+        "domain": "tryaxistools.com",
+        "first_name": "lori",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "riley@tryflowcloud.com",
+        "domain": "tryflowcloud.com",
+        "first_name": "riley",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "monica@useauratools.com",
+        "domain": "useauratools.com",
+        "first_name": "monica",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "skylar@valorflux.com",
+        "domain": "valorflux.com",
+        "first_name": "skylar",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "sophia@vectraempyrean.org",
+        "domain": "vectraempyrean.org",
+        "first_name": "sophia",
+        "batch": "Batch 2"
+      }
+    ]
+  },
+  "HTML-6": {
+    "type": "HTML",
+    "emails": [
+      {
+        "email": "richard@bestcrown.org",
+        "domain": "bestcrown.org",
+        "first_name": "richard",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "kenneth@bizrefinevalor.org",
+        "domain": "bizrefinevalor.org",
+        "first_name": "kenneth",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "caroline@curvetriumph.com",
+        "domain": "curvetriumph.com",
+        "first_name": "caroline",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "zachary@decagammadesk.org",
+        "domain": "decagammadesk.org",
+        "first_name": "zachary",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "penelope@emberapathgist.org",
+        "domain": "emberapathgist.org",
+        "first_name": "penelope",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "wayne@expervaulttrix.org",
+        "domain": "expervaulttrix.org",
+        "first_name": "wayne",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "jack@firmamentpixel.org",
+        "domain": "firmamentpixel.org",
+        "first_name": "jack",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "juliana@frontresonatenovelty.com",
+        "domain": "frontresonatenovelty.com",
+        "first_name": "juliana",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "victoria@fulcrumbeacon.com",
+        "domain": "fulcrumbeacon.com",
+        "first_name": "victoria",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "jack@gyrohalcyoncanvas.org",
+        "domain": "gyrohalcyoncanvas.org",
+        "first_name": "jack",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "william@halonectra.org",
+        "domain": "halonectra.org",
+        "first_name": "william",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "natalie@haloworld.org",
+        "domain": "haloworld.org",
+        "first_name": "natalie",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "michelle@imagiaxiomaticmomentumx.org",
+        "domain": "imagiaxiomaticmomentumx.org",
+        "first_name": "michelle",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "sarah@intretruealignamplifier.com",
+        "domain": "intretruealignamplifier.com",
+        "first_name": "sarah",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "zoe@juxtaprimacyenrich.com",
+        "domain": "juxtaprimacyenrich.com",
+        "first_name": "zoe",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "joshua@launchzephyr.org",
+        "domain": "launchzephyr.org",
+        "first_name": "joshua",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "kenneth@powetask.org",
+        "domain": "powetask.org",
+        "first_name": "kenneth",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "howard@protocrew.co",
+        "domain": "protocrew.co",
+        "first_name": "howard",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "savannah@radarwiki.org",
+        "domain": "radarwiki.org",
+        "first_name": "savannah",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "olivia@reimaginefuso.com",
+        "domain": "reimaginefuso.com",
+        "first_name": "olivia",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "paul@skylimeridian.org",
+        "domain": "skylimeridian.org",
+        "first_name": "paul",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "luna@traceelev.com",
+        "domain": "traceelev.com",
+        "first_name": "luna",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "freya@tryactkit.com",
+        "domain": "tryactkit.com",
+        "first_name": "freya",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "kira@tryauragen.com",
+        "domain": "tryauragen.com",
+        "first_name": "kira",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "oliver@trybeamtech.com",
+        "domain": "trybeamtech.com",
+        "first_name": "oliver",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "siena@useaxiskit.com",
+        "domain": "useaxiskit.com",
+        "first_name": "siena",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "jesse@vectraempyrean.org",
+        "domain": "vectraempyrean.org",
+        "first_name": "jesse",
+        "batch": "Batch 2"
+      }
+    ]
+  },
+  "HTML-7": {
+    "type": "HTML",
+    "emails": [
+      {
+        "email": "vincent@amplifyarcadiatele.org",
+        "domain": "amplifyarcadiatele.org",
+        "first_name": "vincent",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "nicole@argentinnovationconfluence.com",
+        "domain": "argentinnovationconfluence.com",
+        "first_name": "nicole",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "melissa@ascendozenflowmeter.org",
+        "domain": "ascendozenflowmeter.org",
+        "first_name": "melissa",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "benjamin@bizrefinevalor.org",
+        "domain": "bizrefinevalor.org",
+        "first_name": "benjamin",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "stephanie@chromfidelity.org",
+        "domain": "chromfidelity.org",
+        "first_name": "stephanie",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "willie@crispoutreachess.org",
+        "domain": "crispoutreachess.org",
+        "first_name": "willie",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "william@ecliradiantxradiance.com",
+        "domain": "ecliradiantxradiance.com",
+        "first_name": "william",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "ethan@elicemergechannel.com",
+        "domain": "elicemergechannel.com",
+        "first_name": "ethan",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "jacob@frontresonatenovelty.com",
+        "domain": "frontresonatenovelty.com",
+        "first_name": "jacob",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "larry@haloworld.org",
+        "domain": "haloworld.org",
+        "first_name": "larry",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "ryan@intretruealignlife.org",
+        "domain": "intretruealignlife.org",
+        "first_name": "ryan",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "michelle@mistsolidcore.org",
+        "domain": "mistsolidcore.org",
+        "first_name": "michelle",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "quinn@ourvaultstack.com",
+        "domain": "ourvaultstack.com",
+        "first_name": "quinn",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "valerie@radarwiki.org",
+        "domain": "radarwiki.org",
+        "first_name": "valerie",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "lily@radiusxchroma.com",
+        "domain": "radiusxchroma.com",
+        "first_name": "lily",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "timothy@reimaginefuso.com",
+        "domain": "reimaginefuso.com",
+        "first_name": "timothy",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "victoria@replyscalar.com",
+        "domain": "replyscalar.com",
+        "first_name": "victoria",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "patrick@sensaluminatetint.com",
+        "domain": "sensaluminatetint.com",
+        "first_name": "patrick",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "peter@traceelev.com",
+        "domain": "traceelev.com",
+        "first_name": "peter",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "tess@tryauracloud.com",
+        "domain": "tryauracloud.com",
+        "first_name": "tess",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "ruth@tryflowcloud.com",
+        "domain": "tryflowcloud.com",
+        "first_name": "ruth",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "kenzie@tryglowlabs.com",
+        "domain": "tryglowlabs.com",
+        "first_name": "kenzie",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "hazel@tryhyperkit.com",
+        "domain": "tryhyperkit.com",
+        "first_name": "hazel",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "max@tryigniteapp.com",
+        "domain": "tryigniteapp.com",
+        "first_name": "max",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "willa@useatlastech.com",
+        "domain": "useatlastech.com",
+        "first_name": "willa",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "hazel@useaxiskit.com",
+        "domain": "useaxiskit.com",
+        "first_name": "hazel",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "silas@useelevatetools.com",
+        "domain": "useelevatetools.com",
+        "first_name": "silas",
+        "batch": "Batch 1"
+      }
+    ]
+  },
+  "HTML-8": {
+    "type": "HTML",
+    "emails": [
+      {
+        "email": "richard@amplifyarcadiatele.org",
+        "domain": "amplifyarcadiatele.org",
+        "first_name": "richard",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "donald@beamoadaptiveroad.org",
+        "domain": "beamoadaptiveroad.org",
+        "first_name": "donald",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "peter@chromfidelity.org",
+        "domain": "chromfidelity.org",
+        "first_name": "peter",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "gabriella@curvetriumph.com",
+        "domain": "curvetriumph.com",
+        "first_name": "gabriella",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "lawrence@decaallies.org",
+        "domain": "decaallies.org",
+        "first_name": "lawrence",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "terry@ecliradiantxradiance.com",
+        "domain": "ecliradiantxradiance.com",
+        "first_name": "terry",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "jennifer@firmamentpixel.org",
+        "domain": "firmamentpixel.org",
+        "first_name": "jennifer",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "lily@freedomquantify.org",
+        "domain": "freedomquantify.org",
+        "first_name": "lily",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "russell@gradiessentialwire.com",
+        "domain": "gradiessentialwire.com",
+        "first_name": "russell",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "sarah@haloworld.org",
+        "domain": "haloworld.org",
+        "first_name": "sarah",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "sophia@intretruealignamplifier.com",
+        "domain": "intretruealignamplifier.com",
+        "first_name": "sophia",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "olivia@juxtaprimacyenrich.com",
+        "domain": "juxtaprimacyenrich.com",
+        "first_name": "olivia",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "jack@mindfocuscanvas.org",
+        "domain": "mindfocuscanvas.org",
+        "first_name": "jack",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "landon@ourvaultops.com",
+        "domain": "ourvaultops.com",
+        "first_name": "landon",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "naomi@provocrestlineome.com",
+        "domain": "provocrestlineome.com",
+        "first_name": "naomi",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "eugene@resonateunlimited.org",
+        "domain": "resonateunlimited.org",
+        "first_name": "eugene",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "paul@sensaluminatetint.com",
+        "domain": "sensaluminatetint.com",
+        "first_name": "paul",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "naomi@tryauracloud.com",
+        "domain": "tryauracloud.com",
+        "first_name": "naomi",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "skye@tryaxiskit.com",
+        "domain": "tryaxiskit.com",
+        "first_name": "skye",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "mia@tryaxisstack.com",
+        "domain": "tryaxisstack.com",
+        "first_name": "mia",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "bria@trybeampro.com",
+        "domain": "trybeampro.com",
+        "first_name": "bria",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "thea@trybolttools.com",
+        "domain": "trybolttools.com",
+        "first_name": "thea",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "brooke@tryfuturepro.com",
+        "domain": "tryfuturepro.com",
+        "first_name": "brooke",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "sally@tryglowlabs.com",
+        "domain": "tryglowlabs.com",
+        "first_name": "sally",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "tori@tryhyperkit.com",
+        "domain": "tryhyperkit.com",
+        "first_name": "tori",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "wren@tryshiftbox.com",
+        "domain": "tryshiftbox.com",
+        "first_name": "wren",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "olivia@valorflux.com",
+        "domain": "valorflux.com",
+        "first_name": "olivia",
+        "batch": "Batch 1"
+      }
+    ]
+  },
+  "HTML-9": {
+    "type": "HTML",
+    "emails": [
+      {
+        "email": "fred@ascendozenflowmeter.org",
+        "domain": "ascendozenflowmeter.org",
+        "first_name": "fred",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "mary@astroshape.org",
+        "domain": "astroshape.org",
+        "first_name": "mary",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "edward@beamoadaptiveroad.org",
+        "domain": "beamoadaptiveroad.org",
+        "first_name": "edward",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "keith@bestcrown.org",
+        "domain": "bestcrown.org",
+        "first_name": "keith",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "james@chromfidelity.org",
+        "domain": "chromfidelity.org",
+        "first_name": "james",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "michael@chromosynergyhalcyon.org",
+        "domain": "chromosynergyhalcyon.org",
+        "first_name": "michael",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "stephen@decagammadesk.org",
+        "domain": "decagammadesk.org",
+        "first_name": "stephen",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "joseph@eclipseintrinsicmoto.com",
+        "domain": "eclipseintrinsicmoto.com",
+        "first_name": "joseph",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "peter@emberapathgist.org",
+        "domain": "emberapathgist.org",
+        "first_name": "peter",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "matthew@expaflowmaticnet.com",
+        "domain": "expaflowmaticnet.com",
+        "first_name": "matthew",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "evelyn@firmamentpixel.org",
+        "domain": "firmamentpixel.org",
+        "first_name": "evelyn",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "henry@forsaocity.org",
+        "domain": "forsaocity.org",
+        "first_name": "henry",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "richard@gigasteer.org",
+        "domain": "gigasteer.org",
+        "first_name": "richard",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "jacob@lidocrestviewmira.org",
+        "domain": "lidocrestviewmira.org",
+        "first_name": "jacob",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "tyler@mindfocuscanvas.org",
+        "domain": "mindfocuscanvas.org",
+        "first_name": "tyler",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "nicholas@nexsysthrive.com",
+        "domain": "nexsysthrive.com",
+        "first_name": "nicholas",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "nyla@ourvaultops.com",
+        "domain": "ourvaultops.com",
+        "first_name": "nyla",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "quinn@ourzentools.com",
+        "domain": "ourzentools.com",
+        "first_name": "quinn",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "randy@protocrew.co",
+        "domain": "protocrew.co",
+        "first_name": "randy",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "douglas@symcultivator.org",
+        "domain": "symcultivator.org",
+        "first_name": "douglas",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "owen@tryatlaskit.com",
+        "domain": "tryatlaskit.com",
+        "first_name": "owen",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "grant@trybaseops.com",
+        "domain": "trybaseops.com",
+        "first_name": "grant",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "shay@tryigniteapp.com",
+        "domain": "tryigniteapp.com",
+        "first_name": "shay",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "nadia@tryshiftbox.com",
+        "domain": "tryshiftbox.com",
+        "first_name": "nadia",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "wren@useatlastech.com",
+        "domain": "useatlastech.com",
+        "first_name": "wren",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "erin@useelevatetools.com",
+        "domain": "useelevatetools.com",
+        "first_name": "erin",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "victoria@valorflux.com",
+        "domain": "valorflux.com",
+        "first_name": "victoria",
+        "batch": "Batch 1"
+      }
+    ]
+  },
+  "PT-1": {
+    "type": "Plain Text",
+    "emails": [
+      {
+        "email": "adriana@altitudexarcana.org",
+        "domain": "altitudexarcana.org",
+        "first_name": "adriana",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "aurora@ascendozenflowmeter.org",
+        "domain": "ascendozenflowmeter.org",
+        "first_name": "aurora",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "bryan@chromfidelity.org",
+        "domain": "chromfidelity.org",
+        "first_name": "bryan",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "jade@chromosynergyhalcyon.org",
+        "domain": "chromosynergyhalcyon.org",
+        "first_name": "jade",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "alan@decaallies.org",
+        "domain": "decaallies.org",
+        "first_name": "alan",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "anna@expervaulttrix.org",
+        "domain": "expervaulttrix.org",
+        "first_name": "anna",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "george@gradiessentialwire.com",
+        "domain": "gradiessentialwire.com",
+        "first_name": "george",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "evelyn@gyrohalcyoncanvas.org",
+        "domain": "gyrohalcyoncanvas.org",
+        "first_name": "evelyn",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "megan@imagiaxiomaticmomentumx.org",
+        "domain": "imagiaxiomaticmomentumx.org",
+        "first_name": "megan",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "amy@inspirexmastery.com",
+        "domain": "inspirexmastery.com",
+        "first_name": "amy",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "juliana@intretruealignamplifier.com",
+        "domain": "intretruealignamplifier.com",
+        "first_name": "juliana",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "john@juxtaprimacyenrich.com",
+        "domain": "juxtaprimacyenrich.com",
+        "first_name": "john",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "carl@mistsolidcore.org",
+        "domain": "mistsolidcore.org",
+        "first_name": "carl",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "andrew@nexsysthrive.com",
+        "domain": "nexsysthrive.com",
+        "first_name": "andrew",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "henry@powetask.org",
+        "domain": "powetask.org",
+        "first_name": "henry",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "aurora@provocrestlineome.com",
+        "domain": "provocrestlineome.com",
+        "first_name": "aurora",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "diana@radarwiki.org",
+        "domain": "radarwiki.org",
+        "first_name": "diana",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "john@sensaluminatetint.com",
+        "domain": "sensaluminatetint.com",
+        "first_name": "john",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "alyssa@tryactkit.com",
+        "domain": "tryactkit.com",
+        "first_name": "alyssa",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "dean@tryarctools.com",
+        "domain": "tryarctools.com",
+        "first_name": "dean",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "elena@tryaxistools.com",
+        "domain": "tryaxistools.com",
+        "first_name": "elena",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "hazel@tryforgeops.com",
+        "domain": "tryforgeops.com",
+        "first_name": "hazel",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "eva@tryshiftbox.com",
+        "domain": "tryshiftbox.com",
+        "first_name": "eva",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "camila@useatlasstack.com",
+        "domain": "useatlasstack.com",
+        "first_name": "camila",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "annika@useauratech.com",
+        "domain": "useauratech.com",
+        "first_name": "annika",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "bea@useaxiskit.com",
+        "domain": "useaxiskit.com",
+        "first_name": "bea",
+        "batch": "Batch 1"
+      }
+    ]
+  },
+  "PT-2": {
+    "type": "Plain Text",
+    "emails": [
+      {
+        "email": "kayla@argentinnovationconfluence.com",
+        "domain": "argentinnovationconfluence.com",
+        "first_name": "kayla",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "bruce@beamoadaptiveroad.org",
+        "domain": "beamoadaptiveroad.org",
+        "first_name": "bruce",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "brandon@curvetriumph.com",
+        "domain": "curvetriumph.com",
+        "first_name": "brandon",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "michael@decagammadesk.org",
+        "domain": "decagammadesk.org",
+        "first_name": "michael",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "andrew@eclipseintrinsicmoto.com",
+        "domain": "eclipseintrinsicmoto.com",
+        "first_name": "andrew",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "albert@ecliradiantxradiance.com",
+        "domain": "ecliradiantxradiance.com",
+        "first_name": "albert",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "layla@expaflowmaticnet.com",
+        "domain": "expaflowmaticnet.com",
+        "first_name": "layla",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "autumn@firmamentpixel.org",
+        "domain": "firmamentpixel.org",
+        "first_name": "autumn",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "alexandra@frontresonatenovelty.com",
+        "domain": "frontresonatenovelty.com",
+        "first_name": "alexandra",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "aria@fulcrumbeacon.com",
+        "domain": "fulcrumbeacon.com",
+        "first_name": "aria",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "bryan@gigasteer.org",
+        "domain": "gigasteer.org",
+        "first_name": "bryan",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "arthur@imagiaxiomaticmomentumx.org",
+        "domain": "imagiaxiomaticmomentumx.org",
+        "first_name": "arthur",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "megan@juxtaprimacyenrich.com",
+        "domain": "juxtaprimacyenrich.com",
+        "first_name": "megan",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "eric@mondovalenceact.org",
+        "domain": "mondovalenceact.org",
+        "first_name": "eric",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "david@mystistreamtag.com",
+        "domain": "mystistreamtag.com",
+        "first_name": "david",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "della@ourzentools.com",
+        "domain": "ourzentools.com",
+        "first_name": "della",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "bobby@provocrestlineome.com",
+        "domain": "provocrestlineome.com",
+        "first_name": "bobby",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "delilah@pulsecoremax.com",
+        "domain": "pulsecoremax.com",
+        "first_name": "delilah",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "emily@replyscalar.com",
+        "domain": "replyscalar.com",
+        "first_name": "emily",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "aurora@symcultivator.org",
+        "domain": "symcultivator.org",
+        "first_name": "aurora",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "april@tryaxiskit.com",
+        "domain": "tryaxiskit.com",
+        "first_name": "april",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "candace@trybaseops.com",
+        "domain": "trybaseops.com",
+        "first_name": "candace",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "ainsley@trybeampro.com",
+        "domain": "trybeampro.com",
+        "first_name": "ainsley",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "fiona@tryhyperkit.com",
+        "domain": "tryhyperkit.com",
+        "first_name": "fiona",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "faith@tryigniteapp.com",
+        "domain": "tryigniteapp.com",
+        "first_name": "faith",
+        "batch": "Batch 1"
+      }
+    ]
+  },
+  "PT-3": {
+    "type": "Plain Text",
+    "emails": [
+      {
+        "email": "daniel@amplifyarcadiatele.org",
+        "domain": "amplifyarcadiatele.org",
+        "first_name": "daniel",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "benjamin@ascendozenflowmeter.org",
+        "domain": "ascendozenflowmeter.org",
+        "first_name": "benjamin",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "evelyn@bestcrown.org",
+        "domain": "bestcrown.org",
+        "first_name": "evelyn",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "anna@bizrefinevalor.org",
+        "domain": "bizrefinevalor.org",
+        "first_name": "anna",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "ellie@decaallies.org",
+        "domain": "decaallies.org",
+        "first_name": "ellie",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "alexander@eclipseintrinsicmoto.com",
+        "domain": "eclipseintrinsicmoto.com",
+        "first_name": "alexander",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "dylan@ecliradiantxradiance.com",
+        "domain": "ecliradiantxradiance.com",
+        "first_name": "dylan",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "ellie@eliteillumineastra.com",
+        "domain": "eliteillumineastra.com",
+        "first_name": "ellie",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "joshua@expaflowmaticnet.com",
+        "domain": "expaflowmaticnet.com",
+        "first_name": "joshua",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "evelyn@forsaocity.org",
+        "domain": "forsaocity.org",
+        "first_name": "evelyn",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "andrew@frontresonatenovelty.com",
+        "domain": "frontresonatenovelty.com",
+        "first_name": "andrew",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "gerald@halonectra.org",
+        "domain": "halonectra.org",
+        "first_name": "gerald",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "arthur@haloworld.org",
+        "domain": "haloworld.org",
+        "first_name": "arthur",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "chloe@marvelalchem.com",
+        "domain": "marvelalchem.com",
+        "first_name": "chloe",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "autumn@mindfocuscanvas.org",
+        "domain": "mindfocuscanvas.org",
+        "first_name": "autumn",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "aaron@mondovalenceact.org",
+        "domain": "mondovalenceact.org",
+        "first_name": "aaron",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "autumn@ourvaultops.com",
+        "domain": "ourvaultops.com",
+        "first_name": "autumn",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "ashley@radarwiki.org",
+        "domain": "radarwiki.org",
+        "first_name": "ashley",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "jeffrey@radiusxchroma.com",
+        "domain": "radiusxchroma.com",
+        "first_name": "jeffrey",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "gary@reimaginefuso.com",
+        "domain": "reimaginefuso.com",
+        "first_name": "gary",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "kevin@replyscalar.com",
+        "domain": "replyscalar.com",
+        "first_name": "kevin",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "maya@skylimeridian.org",
+        "domain": "skylimeridian.org",
+        "first_name": "maya",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "frank@traceelev.com",
+        "domain": "traceelev.com",
+        "first_name": "frank",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "eden@tryaxisstack.com",
+        "domain": "tryaxisstack.com",
+        "first_name": "eden",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "hazel@useauratools.com",
+        "domain": "useauratools.com",
+        "first_name": "hazel",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "chris@useelevatetools.com",
+        "domain": "useelevatetools.com",
+        "first_name": "chris",
+        "batch": "Batch 1"
+      }
+    ]
+  },
+  "PT-4": {
+    "type": "Plain Text",
+    "emails": [
+      {
+        "email": "alan@altitudexarcana.org",
+        "domain": "altitudexarcana.org",
+        "first_name": "alan",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "gary@amplifyarcadiatele.org",
+        "domain": "amplifyarcadiatele.org",
+        "first_name": "gary",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "benjamin@astroshape.org",
+        "domain": "astroshape.org",
+        "first_name": "benjamin",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "benjamin@crispoutreachess.org",
+        "domain": "crispoutreachess.org",
+        "first_name": "benjamin",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "shelby@decagammadesk.org",
+        "domain": "decagammadesk.org",
+        "first_name": "shelby",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "alan@elicemergechannel.com",
+        "domain": "elicemergechannel.com",
+        "first_name": "alan",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "jeffrey@emberapathgist.org",
+        "domain": "emberapathgist.org",
+        "first_name": "jeffrey",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "adrian@expervaulttrix.org",
+        "domain": "expervaulttrix.org",
+        "first_name": "adrian",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "chelsea@forsaocity.org",
+        "domain": "forsaocity.org",
+        "first_name": "chelsea",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "allison@freedomquantify.org",
+        "domain": "freedomquantify.org",
+        "first_name": "allison",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "hannah@gradiessentialwire.com",
+        "domain": "gradiessentialwire.com",
+        "first_name": "hannah",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "rose@halonectra.org",
+        "domain": "halonectra.org",
+        "first_name": "rose",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "edward@lidocrestviewmira.org",
+        "domain": "lidocrestviewmira.org",
+        "first_name": "edward",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "chloe@ourvaultstack.com",
+        "domain": "ourvaultstack.com",
+        "first_name": "chloe",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "dean@ourwisestack.com",
+        "domain": "ourwisestack.com",
+        "first_name": "dean",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "evelyn@protocrew.co",
+        "domain": "protocrew.co",
+        "first_name": "evelyn",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "anna@pulsecoremax.com",
+        "domain": "pulsecoremax.com",
+        "first_name": "anna",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "audrey@reimaginefuso.com",
+        "domain": "reimaginefuso.com",
+        "first_name": "audrey",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "daniela@resonateunlimited.org",
+        "domain": "resonateunlimited.org",
+        "first_name": "daniela",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "elizabeth@skylimeridian.org",
+        "domain": "skylimeridian.org",
+        "first_name": "elizabeth",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "henry@traceelev.com",
+        "domain": "traceelev.com",
+        "first_name": "henry",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "cara@tryatlaskit.com",
+        "domain": "tryatlaskit.com",
+        "first_name": "cara",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "gia@usebeamops.com",
+        "domain": "usebeamops.com",
+        "first_name": "gia",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "henry@valorflux.com",
+        "domain": "valorflux.com",
+        "first_name": "henry",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "hazel@vectraempyrean.org",
+        "domain": "vectraempyrean.org",
+        "first_name": "hazel",
+        "batch": "Batch 2"
+      }
+    ]
+  },
+  "PT-5": {
+    "type": "Plain Text",
+    "emails": [
+      {
+        "email": "angela@argentinnovationconfluence.com",
+        "domain": "argentinnovationconfluence.com",
+        "first_name": "angela",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "carl@astroshape.org",
+        "domain": "astroshape.org",
+        "first_name": "carl",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "christian@beamoadaptiveroad.org",
+        "domain": "beamoadaptiveroad.org",
+        "first_name": "christian",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "adam@chromfidelity.org",
+        "domain": "chromfidelity.org",
+        "first_name": "adam",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "lily@chromosynergyhalcyon.org",
+        "domain": "chromosynergyhalcyon.org",
+        "first_name": "lily",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "aria@crispoutreachess.org",
+        "domain": "crispoutreachess.org",
+        "first_name": "aria",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "daniel@elicemergechannel.com",
+        "domain": "elicemergechannel.com",
+        "first_name": "daniel",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "douglas@eminenmarketcharge.com",
+        "domain": "eminenmarketcharge.com",
+        "first_name": "douglas",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "charlotte@freedomquantify.org",
+        "domain": "freedomquantify.org",
+        "first_name": "charlotte",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "jose@fulcrumbeacon.com",
+        "domain": "fulcrumbeacon.com",
+        "first_name": "jose",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "alexander@haloworld.org",
+        "domain": "haloworld.org",
+        "first_name": "alexander",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "bobby@inspirexmastery.com",
+        "domain": "inspirexmastery.com",
+        "first_name": "bobby",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "emily@intretruealignamplifier.com",
+        "domain": "intretruealignamplifier.com",
+        "first_name": "emily",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "donald@intretruealignlife.org",
+        "domain": "intretruealignlife.org",
+        "first_name": "donald",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "daniel@launchzephyr.org",
+        "domain": "launchzephyr.org",
+        "first_name": "daniel",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "roger@marvelalchem.com",
+        "domain": "marvelalchem.com",
+        "first_name": "roger",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "andrew@mystistreamtag.com",
+        "domain": "mystistreamtag.com",
+        "first_name": "andrew",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "kayla@pleniluminousfreeflow.org",
+        "domain": "pleniluminousfreeflow.org",
+        "first_name": "kayla",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "benjamin@powetask.org",
+        "domain": "powetask.org",
+        "first_name": "benjamin",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "george@protocrew.co",
+        "domain": "protocrew.co",
+        "first_name": "george",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "aurora@radiusxchroma.com",
+        "domain": "radiusxchroma.com",
+        "first_name": "aurora",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "andrew@resonateunlimited.org",
+        "domain": "resonateunlimited.org",
+        "first_name": "andrew",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "ainsley@tryauracloud.com",
+        "domain": "tryauracloud.com",
+        "first_name": "ainsley",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "freya@tryflowcloud.com",
+        "domain": "tryflowcloud.com",
+        "first_name": "freya",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "erin@tryglowlabs.com",
+        "domain": "tryglowlabs.com",
+        "first_name": "erin",
+        "batch": "Batch 1"
+      }
+    ]
+  },
+  "PT-6": {
+    "type": "Plain Text",
+    "emails": [
+      {
+        "email": "james@bestcrown.org",
+        "domain": "bestcrown.org",
+        "first_name": "james",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "andrew@bizrefinevalor.org",
+        "domain": "bizrefinevalor.org",
+        "first_name": "andrew",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "anthony@curvetriumph.com",
+        "domain": "curvetriumph.com",
+        "first_name": "anthony",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "audrey@eliteillumineastra.com",
+        "domain": "eliteillumineastra.com",
+        "first_name": "audrey",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "kyle@emberapathgist.org",
+        "domain": "emberapathgist.org",
+        "first_name": "kyle",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "delilah@eminenmarketcharge.com",
+        "domain": "eminenmarketcharge.com",
+        "first_name": "delilah",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "austin@firmamentpixel.org",
+        "domain": "firmamentpixel.org",
+        "first_name": "austin",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "julia@gigasteer.org",
+        "domain": "gigasteer.org",
+        "first_name": "julia",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "daniel@gyrohalcyoncanvas.org",
+        "domain": "gyrohalcyoncanvas.org",
+        "first_name": "daniel",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "amanda@intretruealignlife.org",
+        "domain": "intretruealignlife.org",
+        "first_name": "amanda",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "frank@launchzephyr.org",
+        "domain": "launchzephyr.org",
+        "first_name": "frank",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "andrew@lidocrestviewmira.org",
+        "domain": "lidocrestviewmira.org",
+        "first_name": "andrew",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "emily@mindfocuscanvas.org",
+        "domain": "mindfocuscanvas.org",
+        "first_name": "emily",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "aurora@mistsolidcore.org",
+        "domain": "mistsolidcore.org",
+        "first_name": "aurora",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "athena@nexsysthrive.com",
+        "domain": "nexsysthrive.com",
+        "first_name": "athena",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "joseph@pleniluminousfreeflow.org",
+        "domain": "pleniluminousfreeflow.org",
+        "first_name": "joseph",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "howard@sensaluminatetint.com",
+        "domain": "sensaluminatetint.com",
+        "first_name": "howard",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "aaron@symcultivator.org",
+        "domain": "symcultivator.org",
+        "first_name": "aaron",
+        "batch": "Batch 2"
+      },
+      {
+        "email": "bianca@tryauragen.com",
+        "domain": "tryauragen.com",
+        "first_name": "bianca",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "alina@trybeamtech.com",
+        "domain": "trybeamtech.com",
+        "first_name": "alina",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "freya@trybolttools.com",
+        "domain": "trybolttools.com",
+        "first_name": "freya",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "amber@tryfuturepro.com",
+        "domain": "tryfuturepro.com",
+        "first_name": "amber",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "chris@useatlastech.com",
+        "domain": "useatlastech.com",
+        "first_name": "chris",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "michael@valorflux.com",
+        "domain": "valorflux.com",
+        "first_name": "michael",
+        "batch": "Batch 1"
+      },
+      {
+        "email": "frank@vectraempyrean.org",
+        "domain": "vectraempyrean.org",
+        "first_name": "frank",
+        "batch": "Batch 2"
+      }
+    ]
+  }
+}
